@@ -1,0 +1,6 @@
+{
+  "name": "AI Architecture Simulator",
+  "description": "Interactive educational sandbox with split-screen pipeline simulation, code view, and quizzes for AI architectures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
