@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArchitectureTopic } from '../types';
-import { Sparkles, Moon, Sun, Layers, Play, RefreshCw, Code2, Github } from 'lucide-react';
+import { Sparkles, Moon, Sun, Layers, Play, RefreshCw, Code2 } from 'lucide-react';
 
 interface HeaderProps {
   topics: ArchitectureTopic[];
@@ -9,7 +9,6 @@ interface HeaderProps {
   darkMode: boolean;
   onToggleDarkMode: () => void;
   onExportHTML: () => void;
-  onShowGithubPagesModal: () => void;
   onSimulateTurn: () => void;
   isSimulating: boolean;
 }
@@ -21,7 +20,6 @@ export const Header: React.FC<HeaderProps> = ({
   darkMode,
   onToggleDarkMode,
   onExportHTML,
-  onShowGithubPagesModal,
   onSimulateTurn,
   isSimulating,
 }) => {
@@ -101,20 +99,6 @@ export const Header: React.FC<HeaderProps> = ({
         >
           <Code2 className="w-3.5 h-3.5 text-sky-400" />
           <span>Export HTML</span>
-        </button>
-
-        {/* GitHub Pages Deploy Guide Button */}
-        <button
-          onClick={onShowGithubPagesModal}
-          className={`px-3 py-1.5 rounded-md text-xs font-semibold border transition flex items-center gap-1.5 ${
-            darkMode
-              ? 'bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700 hover:border-slate-600'
-              : 'bg-slate-100 border-slate-300 text-slate-700 hover:bg-slate-200'
-          }`}
-          title="GitHub Pages Deployment Guide & Setup"
-        >
-          <Github className="w-3.5 h-3.5 text-emerald-400" />
-          <span className="hidden sm:inline">GitHub Pages</span>
         </button>
 
         {/* Theme Toggle Button */}
